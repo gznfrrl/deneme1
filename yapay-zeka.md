@@ -10,4 +10,4 @@ ve bunlardan kalıpları bulur.
 Claude gibi yapay zekalar yazıları okuyarak öğrendi.
 Bu yüzden sorulara cevap verebilir, metin yazabilir.
 
-Not: Bu metni Claude yazdı, ben GitHub'a koydum
+
