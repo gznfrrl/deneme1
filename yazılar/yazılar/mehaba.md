@@ -1,0 +1,1 @@
+bu benim deneme yazılarım
